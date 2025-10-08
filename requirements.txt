@@ -1,0 +1,45 @@
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Database
+sqlalchemy[asyncio]==2.0.23
+asyncpg==0.29.0
+psycopg2-binary==2.9.9
+
+# LangChain - Using compatible versions for Ollama
+langchain>=0.2.0
+langchain-openai>=0.1.0
+langchain-ollama>=0.1.0
+langchain-community>=0.2.0
+langchain-postgres>=0.0.9
+langchain-text-splitters>=0.2.0
+
+# Vector stores
+pgvector==0.2.4
+
+# Document processing
+pypdf==3.17.1
+# pymupdf==1.24.0  # Commented out due to path with spaces issue
+python-docx==1.1.0
+
+# Cache
+redis[hiredis]==5.0.1
+
+# Message queue
+aio-pika==9.3.1
+
+# Monitoring
+prometheus-fastapi-instrumentator==6.1.0
+sentry-sdk[fastapi]==1.39.1
+
+# Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+
+# Utils
+python-dotenv==1.0.0
+httpx==0.25.2
+tenacity==8.2.3
